@@ -2,7 +2,7 @@
     import FlashCard from "./lib/FlashCard.svelte";
 
     // Define flash cards data structure
-    const flashCards = [
+    const flashCards: { id: number; question: string; answer: string }[] = [
         // Kapitel 2
         //// Lektion 1
         //{ id:  1, question: "das Abitur", answer: "het vwo-eindexamen"},
@@ -614,58 +614,58 @@
         //// Lektion 5
         // Kapitel 3
         //// Duits - Nederlands
-        { id: 589, question: "also", answer: "dus" },
-        { id: 590, question: "der Anfang | die Anfänge", answer: "het begin" },
-        { id: 591, question: "sich anfreunden", answer: "bevriend raken" },
-        { id: 592, question: "die Art und Weise", answer: "de manier" },
-        { id: 593, question: "auffallen", answer: "opvallen" },
-        { id: 594, question: "die Aufmerksamkeit", answer: "de aandacht" },
-        { id: 595, question: "die Beziehung | die Beziehungen", answer: "de relatie" },
-        { id: 596, question: "doch", answer: "toch" },
-        { id: 597, question: "die Erkrankung | die Erkrankungen", answer: "de aandoening" },
-        { id: 598, question: "gegenseitig", answer: "elkaar" },
-        { id: 599, question: "irgendwann", answer: "op een bepaald moment" },
-        { id: 600, question: "der/die Jugendliche | die Jugendlichen", answer: "de jongere" },
-        { id: 601, question: "leider", answer: "helaas" },
-        { id: 602, question: "nicht nur ..., sondern auch", answer: "niet alleen maar ook" },
-        { id: 603, question: "nur", answer: "alleen maar" },
-        { id: 604, question: "pflegen", answer: "onderhouden" },
-        { id: 605, question: "rechtzeitig", answer: "op tijd" },
-        { id: 606, question: "schwänzen", answer: "spijbelen" },
-        { id: 607, question: "schwierig", answer: "moeilijk" },
-        { id: 608, question: "die Sicherheit", answer: "de veiligheid" },
-        { id: 609, question: "die Tätigkeit | die Tätigkeiten", answer: "de activiteit" },
-        { id: 610, question: "wünschen", answer: "wensen" },
-        { id: 611, question: "die Zukunft", answer: "de toekomst" },
+        //{ id: 589, question: "also", answer: "dus" },
+        //{ id: 590, question: "der Anfang | die Anfänge", answer: "het begin" },
+        //{ id: 591, question: "sich anfreunden", answer: "bevriend raken" },
+        //{ id: 592, question: "die Art und Weise", answer: "de manier" },
+        //{ id: 593, question: "auffallen", answer: "opvallen" },
+        //{ id: 594, question: "die Aufmerksamkeit", answer: "de aandacht" },
+        //{ id: 595, question: "die Beziehung | die Beziehungen", answer: "de relatie" },
+        //{ id: 596, question: "doch", answer: "toch" },
+        //{ id: 597, question: "die Erkrankung | die Erkrankungen", answer: "de aandoening" },
+        //{ id: 598, question: "gegenseitig", answer: "elkaar" },
+        //{ id: 599, question: "irgendwann", answer: "op een bepaald moment" },
+        //{ id: 600, question: "der/die Jugendliche | die Jugendlichen", answer: "de jongere" },
+        //{ id: 601, question: "leider", answer: "helaas" },
+        //{ id: 602, question: "nicht nur ..., sondern auch", answer: "niet alleen maar ook" },
+        //{ id: 603, question: "nur", answer: "alleen maar" },
+        //{ id: 604, question: "pflegen", answer: "onderhouden" },
+        //{ id: 605, question: "rechtzeitig", answer: "op tijd" },
+        //{ id: 606, question: "schwänzen", answer: "spijbelen" },
+        //{ id: 607, question: "schwierig", answer: "moeilijk" },
+        //{ id: 608, question: "die Sicherheit", answer: "de veiligheid" },
+        //{ id: 609, question: "die Tätigkeit | die Tätigkeiten", answer: "de activiteit" },
+        //{ id: 610, question: "wünschen", answer: "wensen" },
+        //{ id: 611, question: "die Zukunft", answer: "de toekomst" },
         //// Nederlands - Duits
-        //{ id: 612, question: "dus", answer: "also" },
-        //{ id: 613, question: "het begin", answer: "der Anfang" },
-        //{ id: 614, question: "bevriend raken", answer: "sich anfreunden" },
-        //{ id: 615, question: "de manier", answer: "die Art und Weise" },
-        //{ id: 616, question: "opvallen", answer: "auffallen" },
-        //{ id: 617, question: "de aandacht", answer: "die Aufmerksamkeit" },
-        //{ id: 618, question: "de relatie", answer: "die Beziehung" },
-        //{ id: 619, question: "toch", answer: "doch" },
-        //{ id: 620, question: "de aandoening", answer: "die Erkrankung" },
-        //{ id: 621, question: "elkaar, onderling", answer: "gegenseitig" },
-        //{ id: 622, question: "op een bepaald moment", answer: "irgendwann" },
-        //{ id: 623, question: "de jongere (m/v)", answer: "der/die Jugendliche" },
-        //{ id: 624, question: "helaas", answer: "leider" },
-        //{ id: 625, question: "niet alleen ... maar ook", answer: "nicht nur ..., sondern auch" },
-        //{ id: 626, question: "alleen maar, slechts", answer: "nur" },
-        //{ id: 627, question: "onderhouden", answer: "pflegen" },
-        //{ id: 628, question: "op tijd", answer: "rechtzeitig" },
-        //{ id: 629, question: "spijbelen", answer: "schwanzen" },
-        //{ id: 630, question: "moeilijk", answer: "schwierig" },
-        //{ id: 631, question: "de veiligheid", answer: "die Sicherheit" },
-        //{ id: 632, question: "de activiteit, taak", answer: "die Tatigkeit" },
-        //{ id: 633, question: "wensen", answer: "wunschen" },
-        //{ id: 634, question: "de toekomst", answer: "die Zukunft" },
+        { id: 612, question: "dus", answer: "also" },
+        { id: 613, question: "het begin", answer: "der Anfang" },
+        { id: 614, question: "bevriend raken", answer: "sich anfreunden" },
+        { id: 615, question: "de manier", answer: "die Art und Weise" },
+        { id: 616, question: "opvallen", answer: "auffallen" },
+        { id: 617, question: "de aandacht", answer: "die Aufmerksamkeit" },
+        { id: 618, question: "de relatie", answer: "die Beziehung" },
+        { id: 619, question: "toch", answer: "doch" },
+        { id: 620, question: "de aandoening", answer: "die Erkrankung" },
+        { id: 621, question: "elkaar, onderling", answer: "gegenseitig" },
+        { id: 622, question: "op een bepaald moment", answer: "irgendwann" },
+        { id: 623, question: "de jongere (m/v)", answer: "der Jugendliche" },
+        { id: 624, question: "helaas", answer: "leider" },
+        { id: 625, question: "niet alleen ... maar ook", answer: "nicht nur sondern auch" },
+        { id: 626, question: "alleen maar, slechts", answer: "nur" },
+        { id: 627, question: "onderhouden", answer: "pflegen" },
+        { id: 628, question: "op tijd", answer: "rechtzeitig" },
+        { id: 629, question: "spijbelen", answer: "schwanzen" },
+        { id: 630, question: "moeilijk", answer: "schwierig" },
+        { id: 631, question: "de veiligheid", answer: "die Sicherheit" },
+        { id: 632, question: "de activiteit, taak", answer: "die Tatigkeit" },
+        { id: 633, question: "wensen", answer: "wunschen" },
+        { id: 634, question: "de toekomst", answer: "die Zukunft" },
         ];
 
 
     // Create a shuffled version of the flashcards
-    let shuffledCards = [];
+    let shuffledCards: { id: number; question: string; answer: string }[] = [];
 
     // Fisher-Yates shuffle algorithm function
     function shuffleArray(array: any) {
@@ -687,11 +687,12 @@
     // Keep track of the current card index
     let currentCardIndex = 0;
 
-    // State for tracking points system
+    // State for tracking points system and test progress
     let points = 0;
     let attempted = 0;
+    let incorrectCards: { id: number; question: string; answer: string }[] = [];
+    let isTestCompleted = false;
 
-    // Function to go to the next card
     // Function to go to the next card
     function nextCard() {
         if (currentCardIndex < shuffledCards.length - 1) {
@@ -705,30 +706,59 @@
             currentCardIndex--;
         }
     }
+
     // Function to update points when an answer is submitted
     function handleAnswerSubmit(event: any) {
         const isCorrect = event.detail.isCorrect;
+        const currentCard = shuffledCards[currentCardIndex];
         attempted++;
 
         if (isCorrect) {
             points++; // Add 1 point for correct answer
 
-            // Set a 2-second delay for correct answers before moving to the next card
-            if (currentCardIndex < shuffledCards.length - 1) {
-                setTimeout(() => {
+            // Set a 2-second delay for correct answers before moving to the next card or finishing
+            setTimeout(() => {
+                if (currentCardIndex < shuffledCards.length - 1) {
                     nextCard();
-                }, 2000);
-            }
+                } else {
+                    isTestCompleted = true;
+                }
+            }, 2000);
         } else {
-            // No point deduction for incorrect answers
-
-            // Set a 5-second delay for incorrect answers before moving to the next card
-            if (currentCardIndex < shuffledCards.length - 1) {
-                setTimeout(() => {
-                    nextCard();
-                }, 5000);
+            // Track incorrectly answered card (avoiding duplicates)
+            if (!incorrectCards.some((card) => card.id === currentCard.id)) {
+                incorrectCards = [...incorrectCards, currentCard];
             }
+
+            // Set a 5-second delay for incorrect answers before moving to the next card or finishing
+            setTimeout(() => {
+                if (currentCardIndex < shuffledCards.length - 1) {
+                    nextCard();
+                } else {
+                    isTestCompleted = true;
+                }
+            }, 5000);
         }
+    }
+
+    // Option 1: Repeat only the incorrectly answered words
+    function repeatIncorrectCards() {
+        shuffledCards = shuffleArray(incorrectCards);
+        incorrectCards = [];
+        currentCardIndex = 0;
+        points = 0;
+        attempted = 0;
+        isTestCompleted = false;
+    }
+
+    // Option 2: Retake the entire test
+    function retakeFullTest() {
+        shuffledCards = shuffleArray(flashCards);
+        incorrectCards = [];
+        currentCardIndex = 0;
+        points = 0;
+        attempted = 0;
+        isTestCompleted = false;
     }
 </script>
 
@@ -737,29 +767,49 @@
         <h1>Flash Cards Duits</h1>
 
         <div class="score-container">
-            <p>Points: {points} (Attempted: {attempted})</p>
+            <p>Punten: {points} (Geprobeerd: {attempted})</p>
         </div>
 
-        <div class="card-container">
-            <FlashCard
-                flashCard={shuffledCards[currentCardIndex]}
-                on:answerSubmitted={handleAnswerSubmit}
-            />
-        </div>
+        {#if !isTestCompleted}
+            <div class="card-container">
+                <FlashCard
+                    flashCard={shuffledCards[currentCardIndex]}
+                    on:answerSubmitted={handleAnswerSubmit}
+                />
+            </div>
 
-        <div class="navigation">
-            <button on:click={prevCard} disabled={currentCardIndex === 0}
-                >Previous</button
-            >
-            <span class="card-counter"
-                >{currentCardIndex + 1} / {shuffledCards.length}</span
-            >
-            <button
-                on:click={nextCard}
-                disabled={currentCardIndex === shuffledCards.length - 1}
-                >Next</button
-            >
-        </div>
+            <div class="navigation">
+                <button on:click={prevCard} disabled={currentCardIndex === 0}
+                    >Vorige</button
+                >
+                <span class="card-counter"
+                    >{currentCardIndex + 1} / {shuffledCards.length}</span
+                >
+                <button
+                    on:click={nextCard}
+                    disabled={currentCardIndex === shuffledCards.length - 1}
+                    >Volgende</button
+                >
+            </div>
+        {:else}
+            <div class="end-screen">
+                <h2>Toets afgerond! 🎉</h2>
+                <p>
+                    Je hebt {points} van de {shuffledCards.length} woorden goed beantwoord.
+                </p>
+
+                <div class="end-options">
+                    {#if incorrectCards.length > 0}
+                        <button on:click={repeatIncorrectCards}>
+                            Foute woorden herhalen ({incorrectCards.length})
+                        </button>
+                    {/if}
+                    <button on:click={retakeFullTest}>
+                        Hele toets opnieuw maken
+                    </button>
+                </div>
+            </div>
+        {/if}
     </div>
 </main>
 
@@ -856,5 +906,33 @@
         background-color: rgba(156, 62, 0, 0.1);
         padding: 4px 10px;
         border-radius: 4px;
+    }
+
+    .end-screen {
+        width: 100%;
+        text-align: center;
+        padding: 25px;
+        background-color: rgba(0, 147, 156, 0.05);
+        border-radius: 10px;
+        border: 2px solid #10abb4;
+        box-sizing: border-box;
+    }
+
+    .end-screen h2 {
+        color: #004c50;
+        margin-top: 0;
+        margin-bottom: 12px;
+    }
+
+    .end-screen p {
+        font-size: 1.1rem;
+        margin-bottom: 24px;
+    }
+
+    .end-options {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
     }
 </style>
